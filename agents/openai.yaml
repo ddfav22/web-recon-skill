@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web 信息收集"
+  short_description: "授权范围内的资产发现、关系归类与安全范围记录"
+  default_prompt: "使用 $web-recon，在明确授权范围内执行 Web 信息收集；按用户表达和本次对话已确认习惯做本地规范化，但不要扩大授权范围。"
